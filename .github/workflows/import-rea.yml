@@ -17,7 +17,7 @@ jobs:
           git clone --depth 1 https://github.com/morluto/rea.git source
 
       - name: Checkout destination
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: destination
 
